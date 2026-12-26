@@ -1,0 +1,6 @@
+{
+  "name": "Crown of Aldenmere",
+  "description": "A realistic 3D medieval story-mode RPG where you rise from village freeman to King of Aldenmere through diplomacy, loyalty, and steel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
